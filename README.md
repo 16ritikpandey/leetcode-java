@@ -4,7 +4,7 @@ DSA problems I practise, solved in Java, with the main idea and complexity for e
 
 ## Problems
 
-### Arrays
+### Topic: Arrays
 
 | # | Problem | Difficulty | Idea | Time | Space | Code |
 |---|---|---|---|---|---|---|
@@ -19,14 +19,14 @@ DSA problems I practise, solved in Java, with the main idea and complexity for e
 | 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | Difference array for lit positions, then greedy placement | O(n) | O(n) | [Java](arrays/3964-minimum-lights-to-illuminate-a-road/Solution.java) |
 | - | Rotate Array Left (left variant of [189](https://leetcode.com/problems/rotate-array/)) | Medium | Reverse the first k elements, the rest, then the whole array | O(n) | O(1) | [Java](arrays/rotate-array-left/Solution.java) |
 
-### Strings
+### Topic: Strings
 
 | # | Problem | Difficulty | Idea | Time | Space | Code |
 |---|---|---|---|---|---|---|
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding window with a HashSet | O(n) | O(k) | [Java](strings/0003-longest-substring-without-repeating-characters/Solution.java) |
 | 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | Easy | Depth counter, skip brackets at depth zero | O(n) | O(n) | [Java](strings/1021-remove-outermost-parentheses/Solution.java) |
 
-### Backtracking
+### Topic: Backtracking
 
 | # | Problem | Difficulty | Idea | Time | Space | Code |
 |---|---|---|---|---|---|---|
@@ -37,7 +37,7 @@ DSA problems I practise, solved in Java, with the main idea and complexity for e
 | 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | Medium | Sort, take or skip, skip all equal values together | O(n * 2^n) | O(n) | [Java](backtracking/0090-subsets-ii/Solution.java) |
 | 216 | [Combination Sum III](https://leetcode.com/problems/combination-sum-iii/) | Medium | Take or skip numbers 1 to 9 until k are chosen | O(2^9 * k) | O(9) | [Java](backtracking/0216-combination-sum-iii/Solution.java) |
 
-### Math
+### Topic: Math
 
 | # | Problem | Difficulty | Idea | Time | Space | Code |
 |---|---|---|---|---|---|---|
@@ -47,7 +47,7 @@ DSA problems I practise, solved in Java, with the main idea and complexity for e
 | 1922 | [Count Good Numbers](https://leetcode.com/problems/count-good-numbers/) | Medium | 5^(even positions) * 4^(odd positions) with modular power | O(log n) | O(1) | [Java](math/1922-count-good-numbers/Solution.java) |
 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | Direct condition checks | O(1) | O(1) | [Java](math/3894-traffic-signal-color/Solution.java) |
 
-### Bit Manipulation
+### Topic: Bit Manipulation
 
 | # | Problem | Difficulty | Idea | Time | Space | Code |
 |---|---|---|---|---|---|---|
@@ -60,4 +60,4 @@ Space excludes the returned output for the backtracking problems and Product of 
 
 ## Layout
 
-Each problem has its own folder, grouped by topic, with a `Solution.java` that can be pasted straight into the LeetCode editor.
+Problems are grouped by topic. Each one has its own folder with a `Solution.java` that can be pasted straight into the LeetCode editor.
