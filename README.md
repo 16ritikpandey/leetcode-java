@@ -28,6 +28,7 @@ DSA problems I practise, solved in Java, with the main idea and complexity for e
 | 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | Sliding window, shrink from the left while every character of t is covered | O(m + n) | O(1) | [Java](strings/0076-minimum-window-substring/Solution.java) |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | Sliding window, valid while length minus the highest letter count is at most k | O(n) | O(1) | [Java](strings/0424-longest-repeating-character-replacement/Solution.java) |
 | 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | Easy | Depth counter, skip brackets at depth zero | O(n) | O(n) | [Java](strings/1021-remove-outermost-parentheses/Solution.java) |
+| 1358 | [Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/) | Medium | Sliding window, every start before left is valid for the current end | O(n) | O(1) | [Java](strings/1358-number-of-substrings-containing-all-three-characters/Solution.java) |
 
 ### Topic: Backtracking
 
