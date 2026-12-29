@@ -25,6 +25,7 @@ DSA problems I practise, solved in Java, with the main idea and complexity for e
 | # | Problem | Difficulty | Idea | Time | Space | Code |
 |---|---|---|---|---|---|---|
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding window with a HashSet | O(n) | O(k) | [Java](strings/0003-longest-substring-without-repeating-characters/Solution.java) |
+| 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | Sliding window, valid while length minus the highest letter count is at most k | O(n) | O(1) | [Java](strings/0424-longest-repeating-character-replacement/Solution.java) |
 | 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | Easy | Depth counter, skip brackets at depth zero | O(n) | O(n) | [Java](strings/1021-remove-outermost-parentheses/Solution.java) |
 
 ### Topic: Backtracking
