@@ -56,6 +56,12 @@ DSA problems I practise, solved in Java, with the main idea and complexity for e
 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | A power of two has exactly one set bit | O(1) | O(1) | [Java](bit-manipulation/0231-power-of-two/Solution.java) |
 | 2220 | [Minimum Bit Flips to Convert Number](https://leetcode.com/problems/minimum-bit-flips-to-convert-number/) | Easy | Count the set bits of start XOR goal | O(set bits) | O(1) | [Java](bit-manipulation/2220-minimum-bit-flips-to-convert-number/Solution.java) |
 
+### Topic: Dynamic Programming
+
+| # | Problem | Difficulty | Idea | Time | Space | Code |
+|---|---|---|---|---|---|---|
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | Bitmask DP over processed nodes, take a node once its prerequisites are in the mask | O(2^n * n) | O(2^n) | [Java](dynamic-programming/3530-maximum-profit-from-valid-topological-order-in-dag/Solution.java) |
+
 Space excludes the returned output for the backtracking problems and Product of Array Except Self.
 
 ## Layout
