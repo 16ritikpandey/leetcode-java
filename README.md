@@ -35,6 +35,7 @@ DSA problems I practise, solved in Java, with the main idea and complexity for e
 
 | # | Problem | Difficulty | Idea | Time | Space | Code |
 |---|---|---|---|---|---|---|
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Add digit by digit with a carry, build the answer behind a dummy node | O(max(m, n)) | O(1) | [Java](linked-list/0002-add-two-numbers/Solution.java) |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Point each node back to the previous one in a single pass | O(n) | O(1) | [Java](linked-list/0206-reverse-linked-list/Solution.java) |
 | 237 | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | Medium | Copy the next node's value, then skip the next node | O(1) | O(1) | [Java](linked-list/0237-delete-node-in-a-linked-list/Solution.java) |
 
@@ -74,7 +75,7 @@ DSA problems I practise, solved in Java, with the main idea and complexity for e
 |---|---|---|---|---|---|---|
 | 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | Bitmask DP over processed nodes, take a node once its prerequisites are in the mask | O(2^n * n) | O(2^n) | [Java](dynamic-programming/3530-maximum-profit-from-valid-topological-order-in-dag/Solution.java) |
 
-Space excludes the returned output for the backtracking problems and Product of Array Except Self.
+Space excludes the returned output for the backtracking problems, Product of Array Except Self and Add Two Numbers.
 
 ## Layout
 
