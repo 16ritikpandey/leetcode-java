@@ -31,6 +31,12 @@ DSA problems I practise, solved in Java, with the main idea and complexity for e
 | 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | Easy | Depth counter, skip brackets at depth zero | O(n) | O(n) | [Java](strings/1021-remove-outermost-parentheses/Solution.java) |
 | 1358 | [Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/) | Medium | Sliding window, every start before left is valid for the current end | O(n) | O(1) | [Java](strings/1358-number-of-substrings-containing-all-three-characters/Solution.java) |
 
+### Topic: Linked List
+
+| # | Problem | Difficulty | Idea | Time | Space | Code |
+|---|---|---|---|---|---|---|
+| 237 | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | Medium | Copy the next node's value, then skip the next node | O(1) | O(1) | [Java](linked-list/0237-delete-node-in-a-linked-list/Solution.java) |
+
 ### Topic: Backtracking
 
 | # | Problem | Difficulty | Idea | Time | Space | Code |
@@ -71,4 +77,4 @@ Space excludes the returned output for the backtracking problems and Product of 
 
 ## Layout
 
-Problems are grouped by topic. Each one has its own folder with a `Solution.java` that can be pasted straight into the LeetCode editor.
+Problems are grouped by topic. Each one has its own folder with a `Solution.java` that can be pasted straight into the LeetCode editor. Linked list solutions use the `ListNode` class that LeetCode provides.
