@@ -38,6 +38,7 @@ DSA problems I practise, solved in Java, with the main idea and complexity for e
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Add digit by digit with a carry, build the answer behind a dummy node | O(max(m, n)) | O(1) | [Java](linked-list/0002-add-two-numbers/Solution.java) |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Point each node back to the previous one in a single pass | O(n) | O(1) | [Java](linked-list/0206-reverse-linked-list/Solution.java) |
 | 237 | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | Medium | Copy the next node's value, then skip the next node | O(1) | O(1) | [Java](linked-list/0237-delete-node-in-a-linked-list/Solution.java) |
+| 328 | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | Medium | Split into odd and even chains, then attach the even chain at the end | O(n) | O(1) | [Java](linked-list/0328-odd-even-linked-list/Solution.java) |
 
 ### Topic: Backtracking
 
